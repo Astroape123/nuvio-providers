@@ -1,20 +1,37 @@
 {
   "name": "My Personal Scraper Repo",
   "version": "1.0.0",
-  "description": "My personal scrapers",
-  "author": "Astroape123",
   "scrapers": [
     {
       "id": "my-personal-scraper",
-      "name": "My Scraper",
-      "description": "My personal scraper.",
+      "name": "My Test Scraper",
+      "description": "My test scraper.",
       "version": "1.0.0",
-      "filename": "providers/_template.js",
+      "author": "Astroape123",
       "supportedTypes": ["movie", "tv"],
-      "enabled": true,
+      "filename": "providers/_template.js",
+      "enabled": false,
       "logo": "",
       "contentLanguage": ["en"],
       "formats": ["mp4", "mkv"],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "4khdhub",
+      "name": "CVN-4KHDHub",
+      "description": "4KHDHub Movies",
+      "version": "1.0.0",
+      "author": "Zenda-Cross",
+      "supportedTypes": ["movie"],
+      "filename": "providers/4khdhub.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": ["en"],
+      "formats": ["mp4", "mkv", "m3u8"],
+      "limited": false,
+      "disabledPlatforms": [],
       "supportsExternalPlayer": true
     }
   ]
