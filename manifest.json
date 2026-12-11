@@ -9,7 +9,7 @@
       "name": "My Scraper",
       "description": "My personal scraper.",
       "version": "1.0.0",
-      "filename": "providers/template.js",
+      "filename": "providers/_template.js",
       "supportedTypes": ["movie", "tv"],
       "enabled": true,
       "logo": "",
