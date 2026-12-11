@@ -1,22 +1,18 @@
-{
-  "name": "My Personal Scraper Repo",
-  "version": "1.0.0",
-  "description": "My personal scrapers",
-  "author": "Astroape123",
-  "scrapers": [
-    {
-      "id": "my-personal-scraper",
-      "name": "My Scraper",
-      "description": "My personal scraper",
-      "version": "1.0.0",
-      "filename": "providers/template.js",
-      "supportedTypes": ["movie", "tv"],
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": ["en"],
-      "formats": ["mp4", "mkv"],
-      "manifestEnabled": true,
-      "supportsExternalPlayer": true
-    }
-  ]
-}
+[
+  {
+    "id": "my-personal-scraper",
+    "name": "My Scraper",
+    "description": "My personal scraper.",
+    "version": "1.0.0",
+    "author": "Astroape123",
+    "supportedTypes": ["movie", "tv"],
+    "filename": "providers/template.js",
+    "enabled": true,
+    "logo": "",
+    "contentLanguage": ["en"],
+    "formats": ["mp4", "mkv"],
+    "limited": false,
+    "disabledPlatforms": [],
+    "supportsExternalPlayer": true
+  }
+]
