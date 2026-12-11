@@ -1,16 +1,16 @@
 [
   {
-    "id": "template-provider",
-    "name": "Template Provider",
-    "description": "A starter template for creating Nuvio providers.",
+    "id": "my-personal-scraper",
+    "name": "My Scraper",
+    "description": "My personal scraper.",
     "version": "1.0.0",
-    "author": "Your Name",
+    "author": "Astroape123",
     "supportedTypes": [
       "movie",
       "tv"
     ],
     "filename": "providers/template.js",
-    "enabled": false,
+    "enabled": true,
     "logo": "",
     "contentLanguage": [
       "en"
