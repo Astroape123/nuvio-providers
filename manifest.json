@@ -10,7 +10,7 @@
       "author": "Astroape123",
       "supportedTypes": ["movie", "tv"],
       "filename": "providers/_template.js",
-      "enabled": false,
+      "enabled": true,
       "logo": "",
       "contentLanguage": ["en"],
       "formats": ["mp4", "mkv"],
